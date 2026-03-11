@@ -151,10 +151,10 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-[var(--text-primary)] mb-1">Email</h3>
                       <a
-                        href="mailto:hi@joshstrohm.com"
+                        href="mailto:hi@joshstrohm.me"
                         className="text-[var(--text-secondary)] hover:text-[var(--accent-primary)] transition-colors"
                       >
-                        hi@joshstrohm.com
+                        hi@joshstrohm.me
                       </a>
                     </div>
                   </div>
