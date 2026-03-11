@@ -205,7 +205,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-semibold text-[var(--text-primary)] mb-1">Location</h3>
-                      <p className="text-[var(--text-secondary)]">Based in the US</p>
+                      <p className="text-[var(--text-secondary)]">Based in Pennsylvania, US</p>
                       <p className="text-[var(--text-muted)] text-sm">Available for remote work worldwide</p>
                     </div>
                   </div>
