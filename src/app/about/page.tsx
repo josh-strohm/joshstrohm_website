@@ -83,7 +83,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="w-full h-[500px] rounded-3xl overflow-hidden border border-[var(--border)] relative">
                   <Image
-                    src="/Josh_Strohm.JPG"
+                    src="/me.png"
                     alt="Josh Strohm"
                     fill
                     className="object-cover"
